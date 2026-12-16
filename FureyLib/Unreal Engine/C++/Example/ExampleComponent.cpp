@@ -4,7 +4,7 @@
 // Necessary includes here
 // Anything forward-declared should be included or it wont compile
 
-UExampleComponent::UExampleComponent()
+UExampleComponent::UExampleComponent() : Super()
 {
 	PrimaryComponentTick.bCanEverTick = true; // Set to false if TickComponent() is unused
 

@@ -51,7 +51,7 @@ void UExampleComponent::TickComponent(float DeltaTime, ELevelTick TickType, FAct
 
 USceneComponent* UExampleComponent::GetOtherComponent() const
 {
-	return OtherComponent.Get();
+	return OtherComponent;
 }
 
 void UExampleComponent::SetOtherComponent_Implementation(USceneComponent* InOtherComponent)

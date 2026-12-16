@@ -61,7 +61,7 @@ UStaticMeshComponent* AExampleActor::GetStaticMesh() const
 
 AActor* AExampleActor::GetOtherActor() const
 {
-	return OtherActor;
+	return OtherActor.Get();
 }
 
 void AExampleActor::SetOtherActor_Implementation(AActor* InOtherActor)

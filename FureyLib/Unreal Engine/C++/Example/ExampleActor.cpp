@@ -5,7 +5,7 @@
 // Necessary includes here
 // Anything forward-declared should be included or it wont compile
 
-AExampleActor::AExampleActor()
+AExampleActor::AExampleActor() : Super()
 {
 	PrimaryActorTick.bCanEverTick = true; // Set to false if Tick() is unused
 

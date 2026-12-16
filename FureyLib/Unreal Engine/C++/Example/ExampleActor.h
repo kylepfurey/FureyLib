@@ -45,7 +45,7 @@ protected:
 	virtual void BeginPlay() override;
 	// Like OnDestroy() in Unity
 	virtual void EndPlay(const EEndPlayReason::Type EndPlayReason) override;
-	// Like OnValidate() in Unity
+	// Like OnValidate() in Unity, but runs when moved in editor and on spawn
 	virtual void OnConstruction(const FTransform& Transform) override;
 
 public:

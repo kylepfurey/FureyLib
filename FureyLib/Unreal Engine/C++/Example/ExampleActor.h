@@ -27,7 +27,7 @@ private:
 	// Hidden in blueprints but editable in inspector
 	// Implement a getter and setter for these
 	UPROPERTY(EditAnywhere, Category = "Example Actor")
-	TWeakObjectPtr<AActor> OtherActor;
+	TObjectPtr<AActor> OtherActor;
 
 public:
 	// Mutable variable in blueprints and editable in inspector

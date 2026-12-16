@@ -1,0 +1,67 @@
+
+#include "ExampleActor.h"
+#include "Components/StaticMeshComponent.h"
+// Necessary includes here
+// Anything forward-declared should be included or it wont compile
+
+AExampleActor::AExampleActor()
+{
+	PrimaryActorTick.bCanEverTick = true; // Set to false if Tick() is unused
+
+	// Set all editor default values here
+	// Primitives (bool, int32, float, pointers, etc) should always be initialized
+	// Structs (FVector, FRotator, etc) are optionally initialized
+	OtherActor = nullptr;
+	Value = 0;
+
+	// CreateDefaultSubobject() spawns this component with the actor
+	// This guarantees we can edit it in the inspector
+	StaticMesh = CreateDefaultSubobject<UStaticMeshComponent>(TEXT("Static Mesh"));
+	SetRootComponent(StaticMesh);
+
+	// TODO
+}
+
+void AExampleActor::BeginPlay()
+{
+	Super::BeginPlay(); // Always call base method FIRST here
+
+	// TODO
+}
+
+void AExampleActor::EndPlay(const EEndPlayReason::Type EndPlayReason)
+{
+	// TODO
+
+	Super::EndPlay(EndPlayReason); // Always call base method LAST here
+}
+
+void AExampleActor::OnConstruction(const FTransform& Transform)
+{
+	Super::OnConstruction(Transform); // Always call base method FIRST here
+
+	// TODO
+}
+
+void AExampleActor::Tick(float DeltaTime)
+{
+	Super::Tick(DeltaTime); // Always call base method FIRST here
+
+	// TODO
+}
+
+AActor* AExampleActor::GetOtherActor() const
+{
+	return OtherActor;
+}
+
+UStaticMeshComponent* AExampleActor::GetStaticMesh() const
+{
+	return StaticMesh;
+}
+
+void AExampleActor::SetOtherActor_Implementation(AActor* InOtherActor)
+{
+	// Nullptr comparison doesn't check for destroyed objects, so this is always safer
+	OtherActor = IsValid(InOtherActor) ? InOtherActor : nullptr;
+}

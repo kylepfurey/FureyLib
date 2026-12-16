@@ -6,6 +6,7 @@
 #include "ExampleActor.generated.h"
 
 // In header files, any other types you need pointers to should always be forward-declared, not included
+class UStaticMeshComponent;
 class AActor;
 
 // Actors are like prefabs in Unity but with logic

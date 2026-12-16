@@ -16,17 +16,17 @@ class GAME_API AExampleActor : public AActor
 	// Required
 	GENERATED_BODY()
 
-private:
-	// Hidden in blueprints but editable in inspector
-	// Implement a getter and setter for these
-	UPROPERTY(EditAnywhere, Category = "Example Actor")
-	AActor* OtherActor;
-
 protected:
 	// Read-only variable in blueprints, not editable in inspector
 	// We can initialize this in the constructor so it spawns with this component
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Example Actor")
 	UStaticMeshComponent* StaticMesh;
+
+private:
+	// Hidden in blueprints but editable in inspector
+	// Implement a getter and setter for these
+	UPROPERTY(EditAnywhere, Category = "Example Actor")
+	AActor* OtherActor;
 
 public:
 	// Mutable variable in blueprints and editable in inspector
@@ -56,9 +56,9 @@ public:
 	// BlueprintPure is only for getters (no execution pins)
 	// Don't make virtual unless needed
 	UFUNCTION(BlueprintPure, Category = "Example Actor")
-	AActor* GetOtherActor() const;
-	UFUNCTION(BlueprintPure, Category = "Example Actor")
 	UStaticMeshComponent* GetStaticMesh() const;
+	UFUNCTION(BlueprintPure, Category = "Example Actor")
+	AActor* GetOtherActor() const;
 
 	// Allows calling and overriding in blueprints
 	// BlueprintNativeEvent means the method is implemented in C++ with the _Implementation suffix

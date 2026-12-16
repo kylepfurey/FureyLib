@@ -4,7 +4,7 @@
 // Necessary includes here
 // Anything forward-declared should be included or it wont compile
 
-UExampleAsset::UExampleAsset()
+UExampleAsset::UExampleAsset() : Super()
 {
 	// Set all editor default values here
 	// Primitives (bool, int32, float, pointers, etc) should always be initialized

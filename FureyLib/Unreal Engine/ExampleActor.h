@@ -18,7 +18,7 @@ class GAME_API AExampleActor : public AActor
 
 protected:
 	// Read-only variable in blueprints, not editable in inspector
-	// We can initialize this in the constructor so it spawns with this component
+	// We will initialize this pointer in the constructor so the actor always spawns with this component
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Example Actor")
 	UStaticMeshComponent* StaticMesh;
 

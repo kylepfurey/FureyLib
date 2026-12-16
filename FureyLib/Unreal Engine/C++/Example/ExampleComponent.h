@@ -6,7 +6,7 @@
 #include "ExampleComponent.generated.h"
 
 // In header files, any other types you need pointers to should always be forward-declared, not included
-class UStaticMeshComponent;
+class USceneComponent;
 
 // Scene components are a lot like Unity components
 // Unlike actor components, they have a transform

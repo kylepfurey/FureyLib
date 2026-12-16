@@ -8,16 +8,16 @@ AExampleActor::AExampleActor()
 {
 	PrimaryActorTick.bCanEverTick = true; // Set to false if Tick() is unused
 
+	// CreateDefaultSubobject() spawns this component with the actor
+	// This guarantees we can edit it in the inspector
+	StaticMesh = CreateDefaultSubobject<UStaticMeshComponent>(TEXT("Static Mesh"));
+	SetRootComponent(StaticMesh);
+
 	// Set all editor default values here
 	// Primitives (bool, int32, float, pointers, etc) should always be initialized
 	// Structs (FVector, FRotator, etc) are optionally initialized
 	OtherActor = nullptr;
 	Value = 0;
-
-	// CreateDefaultSubobject() spawns this component with the actor
-	// This guarantees we can edit it in the inspector
-	StaticMesh = CreateDefaultSubobject<UStaticMeshComponent>(TEXT("Static Mesh"));
-	SetRootComponent(StaticMesh);
 
 	// TODO
 }
@@ -50,14 +50,14 @@ void AExampleActor::Tick(float DeltaTime)
 	// TODO
 }
 
-AActor* AExampleActor::GetOtherActor() const
-{
-	return OtherActor;
-}
-
 UStaticMeshComponent* AExampleActor::GetStaticMesh() const
 {
 	return StaticMesh;
+}
+
+AActor* AExampleActor::GetOtherActor() const
+{
+	return OtherActor;
 }
 
 void AExampleActor::SetOtherActor_Implementation(AActor* InOtherActor)

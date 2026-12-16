@@ -21,7 +21,7 @@ private:
 	// Hidden in blueprints but editable in inspector
 	// Implement a getter and setter for these
 	UPROPERTY(EditAnywhere, Category = "Example Component")
-	UStaticMeshComponent* OtherComponent;
+	USceneComponent* OtherComponent;
 
 public:
 	// Mutable variable in blueprints and editable in inspector
@@ -53,11 +53,11 @@ public:
 	// BlueprintPure is only for getters (no execution pins)
 	// Don't make virtual unless needed
 	UFUNCTION(BlueprintPure, Category = "Example Component")
-	UStaticMeshComponent* GetOtherComponent() const;
+	USceneComponent* GetOtherComponent() const;
 
 	// Allows calling and overriding in blueprints
 	// BlueprintNativeEvent means the method is implemented in C++ with the _Implementation suffix
 	// Cannot be virtual in C++ but is virtual
 	UFUNCTION(BlueprintNativeEvent, BlueprintCallable, Category = "Example Component")
-	void SetOtherComponent(UStaticMeshComponent* InOtherComponent);
+	void SetOtherComponent(USceneComponent* InOtherComponent);
 };

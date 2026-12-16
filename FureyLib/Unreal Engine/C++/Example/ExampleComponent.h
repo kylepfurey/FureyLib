@@ -21,7 +21,7 @@ private:
 	// Hidden in blueprints but editable in inspector
 	// Implement a getter and setter for these
 	UPROPERTY(EditAnywhere, Category = "Example Component")
-	TWeakObjectPtr<USceneComponent> OtherComponent;
+	TObjectPtr<USceneComponent> OtherComponent;
 
 public:
 	// Mutable variable in blueprints and editable in inspector

@@ -23,7 +23,6 @@ protected:
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Example Actor")
 	UStaticMeshComponent* StaticMesh;
 
-private:
 	// Hidden in blueprints but editable in inspector
 	// Implement a getter and setter for these
 	UPROPERTY(EditAnywhere, Category = "Example Actor")

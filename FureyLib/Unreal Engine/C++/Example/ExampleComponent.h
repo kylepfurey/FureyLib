@@ -17,7 +17,7 @@ class GAME_API UExampleComponent : public USceneComponent
 	// Required
 	GENERATED_BODY()
 
-private:
+protected:
 	// Hidden in blueprints but editable in inspector
 	// Implement a getter and setter for these
 	UPROPERTY(EditAnywhere, Category = "Example Component")

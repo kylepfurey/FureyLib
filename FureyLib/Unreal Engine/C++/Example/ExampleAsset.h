@@ -17,7 +17,7 @@ class GAME_API UExampleAsset : public UPrimaryDataAsset
 	// Required
 	GENERATED_BODY()
 
-private:
+protected:
 	// Hidden in blueprints but editable in inspector
 	// Implement a getter for these
 	UPROPERTY(EditAnywhere, Category = "Example Asset")

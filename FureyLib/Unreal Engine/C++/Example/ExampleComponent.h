@@ -11,7 +11,7 @@ class UStaticMeshComponent;
 // Scene components are a lot like Unity components
 // Unlike actor components, they have a transform
 // Scene components use the U prefix (from UObject)
-UCLASS(ClassGroup = (Custom), meta = (BlueprintSpawnableComponent))
+UCLASS(Blueprintable, ClassGroup = (Custom), meta = (BlueprintSpawnableComponent))
 class GAME_API UExampleComponent : public USceneComponent
 {
 	// Required

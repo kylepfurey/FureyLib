@@ -8,6 +8,7 @@
 AExampleActor::AExampleActor() : Super()
 {
 	PrimaryActorTick.bCanEverTick = true; // Set to false if Tick() is unused
+	bRunConstructionScriptOnDrag = false; // Just annoying if enabled
 
 	// CreateDefaultSubobject() spawns this component with the actor
 	// This guarantees we can edit it in the inspector

@@ -19,7 +19,7 @@ class GAME_API UExampleAsset : public UPrimaryDataAsset
 
 private:
 	// Hidden in blueprints but editable in inspector
-	// Implement a getter and setter for these
+	// Implement a getter for these
 	UPROPERTY(EditAnywhere, Category = "Example Asset")
 	FName Name;
 	UPROPERTY(EditAnywhere, Category = "Example Asset")

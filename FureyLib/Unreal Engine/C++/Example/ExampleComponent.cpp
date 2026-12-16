@@ -1,6 +1,6 @@
 
 #include "ExampleComponent.h"
-#include "Components/StaticMeshComponent.h"
+#include "Components/SceneComponent.h"
 // Necessary includes here
 // Anything forward-declared should be included or it wont compile
 
@@ -49,12 +49,12 @@ void UExampleComponent::TickComponent(float DeltaTime, ELevelTick TickType, FAct
 	// TODO
 }
 
-UStaticMeshComponent* UExampleComponent::GetOtherComponent() const
+USceneComponent* UExampleComponent::GetOtherComponent() const
 {
 	return OtherComponent;
 }
 
-void UExampleComponent::SetOtherComponent_Implementation(UStaticMeshComponent* InOtherComponent)
+void UExampleComponent::SetOtherComponent_Implementation(USceneComponent* InOtherComponent)
 {
 	// Nullptr comparison doesn't check for destroyed objects, so this is always safer
 	OtherComponent = IsValid(InOtherComponent) ? InOtherComponent : nullptr;

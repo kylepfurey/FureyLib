@@ -1,6 +1,7 @@
 
 #include "ExampleActor.h"
 #include "Components/StaticMeshComponent.h"
+#include "GameFramework/Actor.h"
 // Necessary includes here
 // Anything forward-declared should be included or it wont compile
 

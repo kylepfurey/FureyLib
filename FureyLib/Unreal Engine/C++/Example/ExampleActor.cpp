@@ -27,7 +27,7 @@ void AExampleActor::BeginPlay()
 {
 	Super::BeginPlay(); // Always call base method FIRST here
 
-	UE_LOG(LogTemp, Log, TEXT("This is how you print in C++"));
+	UE_LOG(LogTemp, Log, TEXT("This is how you log in C++"));
 
 	// TODO
 }
